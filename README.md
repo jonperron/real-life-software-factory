@@ -168,7 +168,7 @@ Flue-powered investigation bot started by a maintainer label (bot:repro): it rep
 - **Factory:** Investigate bot — code open
 - **Stack:** orchestration: Flue in GitHub Actions
 - **Check it yourself:** [`is:issue label:triage/verified`](https://github.com/emdash-cms/emdash/issues?q=is%3Aissue+label%3Atriage%2Fverified) — **57** found
-- **Sources:** [.flue/README.md](https://cdn.jsdelivr.net/gh/emdash-cms/emdash@HEAD/.flue/README.md), [Design rationale (PR](https://github.com/emdash-cms/emdash/pull/1090)
+- **Sources:** [.flue/README.md](https://github.com/emdash-cms/emdash/blob/969c6cb3a50f0d5a951ea98730e2f8133446f44e/.flue/README.md), [Design rationale (PR](https://github.com/emdash-cms/emdash/pull/1090)
 
 ### twbs/bootstrap
 
