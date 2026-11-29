@@ -17,6 +17,6 @@ factory:
   evidence_query: "is:issue label:triage/verified"
 sources:
   - title: .flue/README.md
-    url: https://cdn.jsdelivr.net/gh/emdash-cms/emdash@HEAD/.flue/README.md
+    url: https://github.com/emdash-cms/emdash/blob/969c6cb3a50f0d5a951ea98730e2f8133446f44e/.flue/README.md
   - title: Design rationale (PR #1090)
     url: https://github.com/emdash-cms/emdash/pull/1090
