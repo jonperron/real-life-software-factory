@@ -1,0 +1,32 @@
+name: Strands Factory
+repo: strands-agents/harness-sdk
+license: Apache-2.0
+status: production
+summary: >-
+  Strandly, AWS's deployment of the open source Strands Factory, triages
+  issues, reproduces bugs, implements fixes with tests, reviews PRs and
+  drafts release notes. A maintainer approves every PR before it merges.
+factory:
+  name: Strands Factory (Strandly)
+  since: 2026-11
+  level: 3
+  stages: [intake, triage, reproduce, implement, test, review, release, monitor]
+  human_gates: [merge]
+  factory_code: open
+  factory_repo: strands-agents/devtools
+  stack:
+    orchestration: Strands Harness + Harness SDK on Amazon Bedrock AgentCore Runtime
+    agents: Strandly (reference deployment of Strands Factory)
+    sandbox: Amazon Bedrock AgentCore Runtime instance, separate from the agent's credentials/state runtime
+  bots: [strandly-the-agent]
+  evidence_query: "is:pr author:strandly-the-agent"
+sources:
+  - title: "Strands Factory: how we build software with autonomous agents"
+    url: https://strandsagents.com/blog/introducing-strands-factory/
+    date: 2026-11-30
+notes: >-
+  Strandly's GitHub account has triage-level access on strands-agents/harness-sdk
+  only (no org membership, no push/merge permission); it pushes to its own fork
+  and opens PRs like an outside contributor. 270 PRs by strandly-the-agent found
+  via the evidence query at check time (2026-12-01). Factory source lives under
+  strands-agents/devtools/tree/main/strands-factory.
