@@ -6,7 +6,7 @@
 
 This project tracks **real, public open source repositories** where you can see the factory working: which stages are automated, where humans still gate the work, what it changed, and a GitHub query to check the claims yourself.
 
-13 projects · 10 building blocks · live GitHub stats refreshed 2026-11-25
+13 projects · 10 building blocks · live GitHub stats refreshed 2026-11-30
 
 - [Factory levels](#factory-levels)
 - [Projects](#projects)
@@ -34,10 +34,10 @@ Every project is graded on what its agents are actually allowed to do, not on wh
 | [DocsGPT](#arc53docsgpt) | L3 · Pipeline | intake, triage, review | decision, merge | open | **17 hours -> 6 minutes**<br><sub>Median first response on contributor PRs (Oct 2025 vs Oct 2026) (2026-10)</sub> | 18.4k |
 | [Flue](#withastroflue) | L3 · Pipeline | intake, plan, implement, review | decision, merge | open | – | 8.7k |
 | [GitHub Agentic Workflows (gh-aw)](#githubgh-aw) | L3 · Pipeline | intake, triage, implement, review, release, monitor | merge | open | **72 opened, 48 merged (72.7%)**<br><sub>Copilot agent PRs in 24h (daily report) (2026-08-05)</sub> | 5.7k |
-| [Mastra](#mastra-aimastra) | L3 · Pipeline | intake, triage, reproduce, plan, implement, review, docs | decision, merge | open | **25–35%**<br><sub>Share of PRs automated by Factory (since July alpha) (2026-09)</sub> | 29.8k |
+| [Mastra](#mastra-aimastra) | L3 · Pipeline | intake, triage, reproduce, plan, implement, review, docs | decision, merge | open | **25–35%**<br><sub>Share of PRs automated by Factory (since July alpha) (2026-09)</sub> | 29.9k |
 | [Strands Factory](#strands-agentsharness-sdk) | L3 · Pipeline | intake, triage, reproduce, implement, test, review, release, monitor | merge | open | – | – |
-| [Vercel AI SDK](#vercelai) | L3 · Pipeline | intake, triage, reproduce, implement, review, backport, docs | merge | partial | **25–35%**<br><sub>Share of weekly merged PRs authored by the factory (2026-08)</sub> | 28.2k |
-| [Warp](#warpdotdevwarp) | L3 · Pipeline | intake, triage, plan, implement, review, community | spec, merge | closed | – | 66.1k |
+| [Vercel AI SDK](#vercelai) | L3 · Pipeline | intake, triage, reproduce, implement, review, backport, docs | merge | partial | **25–35%**<br><sub>Share of weekly merged PRs authored by the factory (2026-08)</sub> | 28.3k |
+| [Warp](#warpdotdevwarp) | L3 · Pipeline | intake, triage, plan, implement, review, community | spec, merge | closed | – | 66.2k |
 | [.NET runtime](#dotnetruntime) | L2 · On-demand | implement, review, test | trigger, merge | closed | **878 opened, 535 merged (67.9% success)**<br><sub>CCA PRs over ten months (2026-03)</sub> | 18.5k |
 | [career-ops](#career-ops-hqcareer-ops) | L2 · On-demand | triage, review, test, release, community, docs | decision, merge, release, public-comms | closed | **16 PRs merged, ~25 issues triaged, 1 release**<br><sub>In one documented day (2026-07-02)</sub> | 85.6k |
 | [EmDash](#emdash-cmsemdash) 🧪 | L2 · On-demand | reproduce, diagnose, implement | trigger, merge | open | – | 14.7k |
