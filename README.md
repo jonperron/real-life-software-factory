@@ -6,7 +6,7 @@
 
 This project tracks **real, public open source repositories** where you can see the factory working: which stages are automated, where humans still gate the work, what it changed, and a GitHub query to check the claims yourself.
 
-12 projects · 10 building blocks · live GitHub stats refreshed 2026-11-30
+13 projects · 10 building blocks · live GitHub stats refreshed 2026-11-30
 
 - [Factory levels](#factory-levels)
 - [Projects](#projects)
@@ -23,7 +23,7 @@ Every project is graded on what its agents are actually allowed to do, not on wh
 |---|---|---|---|
 | **L1** | Triage | Agents classify, reproduce and diagnose. They do not push code to the project. | 2 |
 | **L2** | On-demand | A human assigns work; agents open PRs; a human merges. | 3 |
-| **L3** | Pipeline | Work flows from intake to PR without a human trigger; a human gates the merge. | 7 |
+| **L3** | Pipeline | Work flows from intake to PR without a human trigger; a human gates the merge. | 8 |
 | **L4** | Lights-out | Agents merge without human review. | 0 |
 
 ## Projects
@@ -35,6 +35,7 @@ Every project is graded on what its agents are actually allowed to do, not on wh
 | [Flue](#withastroflue) | L3 · Pipeline | intake, plan, implement, review | decision, merge | open | – | 8.7k |
 | [GitHub Agentic Workflows (gh-aw)](#githubgh-aw) | L3 · Pipeline | intake, triage, implement, review, release, monitor | merge | open | **72 opened, 48 merged (72.7%)**<br><sub>Copilot agent PRs in 24h (daily report) (2026-08-05)</sub> | 5.7k |
 | [Mastra](#mastra-aimastra) | L3 · Pipeline | intake, triage, reproduce, plan, implement, review, docs | decision, merge | open | **25–35%**<br><sub>Share of PRs automated by Factory (since July alpha) (2026-09)</sub> | 29.9k |
+| [Strands Factory](#strands-agentsharness-sdk) | L3 · Pipeline | intake, triage, reproduce, implement, test, review, release, monitor | merge | open | – | – |
 | [Vercel AI SDK](#vercelai) | L3 · Pipeline | intake, triage, reproduce, implement, review, backport, docs | merge | partial | **25–35%**<br><sub>Share of weekly merged PRs authored by the factory (2026-08)</sub> | 28.3k |
 | [Warp](#warpdotdevwarp) | L3 · Pipeline | intake, triage, plan, implement, review, community | spec, merge | closed | – | 66.2k |
 | [.NET runtime](#dotnetruntime) | L2 · On-demand | implement, review, test | trigger, merge | closed | **878 opened, 535 merged (67.9% success)**<br><sub>CCA PRs over ten months (2026-03)</sub> | 18.5k |
@@ -106,6 +107,18 @@ Mastra dogfoods its own open source Factory: GitHub, Linear and Slack feed a boa
 - Share of issues closed by Factory: **50–60%** (2026-09, [source](https://mastra.ai/blog/announcing-mastra-factory-beta))
 - _Note:_ Full auto mode was dropped after bursty backlog imports produced hard-to-review work; stages are now configurable. Code under ee/ directories is source-available, the rest is Apache-2.0.
 - **Sources:** [Announcing Mastra Factory Beta](https://mastra.ai/blog/announcing-mastra-factory-beta)
+
+### strands-agents/harness-sdk
+
+**Strands Factory** · L3 · Pipeline · license `Apache-2.0`
+
+Strandly, AWS's deployment of the open source Strands Factory, triages issues, reproduces bugs, implements fixes with tests, reviews PRs and drafts release notes. A maintainer approves every PR before it merges.
+
+- **Factory:** Strands Factory (Strandly) — code open ([strands-agents/devtools](https://github.com/strands-agents/devtools)), since 2026-11
+- **Stack:** orchestration: Strands Harness + Harness SDK on Amazon Bedrock AgentCore Runtime; agents: Strandly (reference deployment of Strands Factory); sandbox: Amazon Bedrock AgentCore Runtime instance, separate from the agent's credentials/state runtime
+- **Check it yourself:** [`is:pr author:strandly-the-agent`](https://github.com/strands-agents/harness-sdk/issues?q=is%3Apr+author%3Astrandly-the-agent)
+- _Note:_ Strandly's GitHub account has triage-level access on strands-agents/harness-sdk only (no org membership, no push/merge permission); it pushes to its own fork and opens PRs like an outside contributor. 270 PRs by strandly-the-agent found via the evidence query at check time (2026-12-01). Factory source lives under strands-agents/devtools/tree/main/strands-factory.
+- **Sources:** [Strands Factory: how we build software with autonomous agents](https://strandsagents.com/blog/introducing-strands-factory/)
 
 ### vercel/ai
 
