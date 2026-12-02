@@ -1,36 +1,42 @@
 {
-  "_updated": "2026-11-25",
+  "_updated": "2026-11-30",
+  "arc53/DocsGPT": {
+    "archived": false,
+    "license": "MIT",
+    "pushed_at": "2026-11-30T06:38:08Z",
+    "stars": 18390
+  },
   "career-ops-hq/career-ops": {
     "archived": false,
     "license": "MIT",
-    "pushed_at": "2026-11-25T10:53:56Z",
-    "stars": 84820
+    "pushed_at": "2026-11-30T06:40:06Z",
+    "stars": 85580
   },
   "dotnet/runtime": {
     "archived": false,
-    "evidence_total": 1842,
+    "evidence_total": 1844,
     "license": "MIT",
-    "pushed_at": "2026-11-25T20:51:40Z",
-    "stars": 18466
+    "pushed_at": "2026-11-30T06:42:53Z",
+    "stars": 18476
   },
   "emdash-cms/emdash": {
     "archived": false,
-    "evidence_total": 57,
+    "evidence_total": 60,
     "license": "MIT",
-    "pushed_at": "2026-11-25T20:57:03Z",
-    "stars": 14601
+    "pushed_at": "2026-11-30T02:36:44Z",
+    "stars": 14664
   },
   "fabro-sh/fabro": {
     "archived": false,
     "license": "MIT",
     "pushed_at": "2026-11-23T13:55:52Z",
-    "stars": 1893
+    "stars": 1911
   },
   "github/gh-aw": {
     "archived": false,
     "license": "MIT",
-    "pushed_at": "2026-11-25T20:57:01Z",
-    "stars": 5693
+    "pushed_at": "2026-11-30T06:43:47Z",
+    "stars": 5731
   },
   "jimbobbennett/software-factory": {
     "archived": false,
@@ -41,20 +47,20 @@
   "mastra-ai/mastra": {
     "archived": false,
     "license": "NOASSERTION",
-    "pushed_at": "2026-11-25T20:58:09Z",
-    "stars": 29817
+    "pushed_at": "2026-11-30T06:44:22Z",
+    "stars": 29910
   },
   "metabase/metabase": {
     "archived": false,
     "license": "NOASSERTION",
-    "pushed_at": "2026-11-25T20:58:31Z",
-    "stars": 50533
+    "pushed_at": "2026-11-30T06:25:03Z",
+    "stars": 50670
   },
   "strongdm/attractor": {
     "archived": false,
     "license": "Apache-2.0",
     "pushed_at": "2026-03-17T21:33:21Z",
-    "stars": 1351
+    "stars": 1356
   },
   "strongdm/cxdb": {
     "archived": false,
@@ -65,45 +71,45 @@
   "supaku/agentfactory": {
     "archived": false,
     "license": "MIT",
-    "pushed_at": "2026-11-09T22:46:09Z",
+    "pushed_at": "2026-11-26T00:41:53Z",
     "stars": 66
   },
   "twbs/bootstrap": {
     "archived": false,
     "license": "MIT",
-    "pushed_at": "2026-11-25T19:03:34Z",
-    "stars": 175134
+    "pushed_at": "2026-11-30T04:20:26Z",
+    "stars": 175122
   },
   "vercel/ai": {
     "archived": false,
-    "evidence_total": 2228,
+    "evidence_total": 2232,
     "license": "NOASSERTION",
-    "pushed_at": "2026-11-25T20:36:51Z",
-    "stars": 28205
+    "pushed_at": "2026-11-30T02:25:51Z",
+    "stars": 28285
   },
   "warpdotdev/warp": {
     "archived": false,
     "license": "AGPL-3.0",
-    "pushed_at": "2026-11-25T20:00:53Z",
-    "stars": 66139
+    "pushed_at": "2026-11-28T21:40:33Z",
+    "stars": 66180
   },
   "withastro/astro": {
     "archived": false,
     "evidence_total": 0,
     "license": "NOASSERTION",
-    "pushed_at": "2026-11-25T19:12:55Z",
-    "stars": 64205
+    "pushed_at": "2026-11-30T03:58:13Z",
+    "stars": 64332
   },
   "withastro/flue": {
     "archived": false,
     "license": "Apache-2.0",
     "pushed_at": "2026-11-18T08:57:27Z",
-    "stars": 8703
+    "stars": 8712
   },
   "withastro/triagebot-action": {
     "archived": false,
     "license": null,
     "pushed_at": "2026-08-28T12:56:56Z",
-    "stars": 234
+    "stars": 236
   }
 }
