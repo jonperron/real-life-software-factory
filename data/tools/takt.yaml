@@ -1,0 +1,14 @@
+name: Takt
+url: https://takt.now/
+repo: crmne/takt
+license: AGPL-3.0-only
+category: workflow-engine
+summary: >-
+  Go coordinator and worker fleet that schedules the sandboxed processes coding
+  agents start (test suites, builds), across multiple machines, so the agent's
+  own container stays small while the actual workload runs where resources exist.
+used_by: [crmne/takt]
+sources:
+  - title: "Coding Agents Aren't the Bottleneck. What They Run Is."
+    url: https://paolino.me/takt/
+    date: 2026-12-07
