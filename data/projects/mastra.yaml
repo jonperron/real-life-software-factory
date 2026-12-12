@@ -13,6 +13,7 @@ factory:
   stages: [intake, triage, reproduce, plan, implement, review, docs]
   human_gates: [decision, merge]
   factory_code: open
+  factory_repo: mastra-ai/template-factory
   stack:
     orchestration: Mastra Factory (rules engine over "work" items)
     sandbox: Mastra platform cloud sandboxes
@@ -26,11 +27,27 @@ metrics:
     value: "50–60%"
     as_of: 2026-09
     source: https://mastra.ai/blog/announcing-mastra-factory-beta
+  - label: Factory PRs vs. human PRs (one-week snapshot)
+    value: "238 opened/merged by Factory vs. 630 merged by humans"
+    as_of: 2026-11-18
+    source: https://news.ycombinator.com/item?id=50548660
 sources:
   - title: Announcing Mastra Factory Beta
     url: https://mastra.ai/blog/announcing-mastra-factory-beta
     date: 2026-09-08
+  - title: "Show HN: Mastra Factory, the open-source software factory we use to build Mastra"
+    url: https://news.ycombinator.com/item?id=50548660
+    date: 2026-11-18
+  - title: mastra-ai/template-factory (GitHub)
+    url: https://github.com/mastra-ai/template-factory
+    date: 2026-11-18
 notes: >-
   Full auto mode was dropped after bursty backlog imports produced hard-to-review
   work; stages are now configurable. Code under ee/ directories is source-available,
-  the rest is Apache-2.0.
+  the rest is Apache-2.0. As of 2026-11-18 the team closed mastra-ai/mastra to
+  outside pull requests, asking contributors for detailed issue reproductions
+  instead, citing a surge of low-value AI-generated PRs; Factory itself shipped
+  as an installable open source template (mastra-ai/template-factory, `npm create
+  factory`) the same day. GitHub's public search could not reconcile the team's
+  868-PR total for that week against visible public-repo activity (536 merged),
+  so the figure may include private repos or a different week.

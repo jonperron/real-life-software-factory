@@ -6,7 +6,7 @@
 
 This project tracks **real, public open source repositories** where you can see the factory working: which stages are automated, where humans still gate the work, what it changed, and a GitHub query to check the claims yourself.
 
-13 projects · 10 building blocks · live GitHub stats refreshed 2026-12-07
+13 projects · 11 building blocks · live GitHub stats refreshed 2026-12-07
 
 - [Factory levels](#factory-levels)
 - [Projects](#projects)
@@ -101,12 +101,13 @@ Every external PR is auto-closed and turned into an issue or discussion. Once a 
 
 Mastra dogfoods its own open source Factory: GitHub, Linear and Slack feed a board (Intake → Triage → Planning → Build → Review → Done) where each stage runs in manual or auto mode.
 
-- **Factory:** Mastra Factory — code open, since 2026-07
+- **Factory:** Mastra Factory — code open ([mastra-ai/template-factory](https://github.com/mastra-ai/template-factory)), since 2026-07
 - **Stack:** orchestration: Mastra Factory (rules engine over "work" items); sandbox: Mastra platform cloud sandboxes
 - Share of PRs automated by Factory (since July alpha): **25–35%** (2026-09, [source](https://mastra.ai/blog/announcing-mastra-factory-beta))
 - Share of issues closed by Factory: **50–60%** (2026-09, [source](https://mastra.ai/blog/announcing-mastra-factory-beta))
-- _Note:_ Full auto mode was dropped after bursty backlog imports produced hard-to-review work; stages are now configurable. Code under ee/ directories is source-available, the rest is Apache-2.0.
-- **Sources:** [Announcing Mastra Factory Beta](https://mastra.ai/blog/announcing-mastra-factory-beta)
+- Factory PRs vs. human PRs (one-week snapshot): **238 opened/merged by Factory vs. 630 merged by humans** (2026-11-18, [source](https://news.ycombinator.com/item?id=50548660))
+- _Note:_ Full auto mode was dropped after bursty backlog imports produced hard-to-review work; stages are now configurable. Code under ee/ directories is source-available, the rest is Apache-2.0. As of 2026-11-18 the team closed mastra-ai/mastra to outside pull requests, asking contributors for detailed issue reproductions instead, citing a surge of low-value AI-generated PRs; Factory itself shipped as an installable open source template (mastra-ai/template-factory, `npm create factory`) the same day. GitHub's public search could not reconcile the team's 868-PR total for that week against visible public-repo activity (536 merged), so the figure may include private repos or a different week.
+- **Sources:** [Announcing Mastra Factory Beta](https://mastra.ai/blog/announcing-mastra-factory-beta), [Show HN: Mastra Factory, the open-source software factory we use to build Mastra](https://news.ycombinator.com/item?id=50548660), [mastra-ai/template-factory (GitHub)](https://github.com/mastra-ai/template-factory)
 
 ### strands-agents/harness-sdk
 
@@ -222,6 +223,7 @@ Open source pieces you can use to build your own factory. Listed only if they co
 | [Fabro](https://github.com/fabro-sh/fabro) | workflow-engine | `MIT` | Rust implementation of the Attractor ideas: processes as Graphviz DOT graphs with branching, loops and human approval gates, model routing via stylesheets, cloud sandboxes. | – | 2.0k |
 | [Flue](https://github.com/withastro/flue) | workflow-engine | `Apache-2.0` | Framework for durable agent workflows that grew out of Astro's auto-triage; connects agents to GitHub, Slack and more. | withastro/astro, withastro/flue, emdash-cms/emdash | 8.7k |
 | [GitHub Agentic Workflows](https://github.com/github/gh-aw) | workflow-engine | `MIT` | Agentic workflows written in Markdown and run on GitHub Actions; the githubnext/agentics repo ships ready-made workflows (Issue Arborist, Sub Issue Closer, ...). | github/gh-aw | 5.8k |
+| [Takt](https://takt.now/) | workflow-engine | `AGPL-3.0-only` | Go coordinator and worker fleet that schedules the sandboxed processes coding agents start (test suites, builds), across multiple machines, so the agent's own container stays small while the actual workload runs where resources exist. | crmne/takt | – |
 
 ## Inclusion criteria
 
