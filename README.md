@@ -6,7 +6,7 @@
 
 This project tracks **real, public open source repositories** where you can see the factory working: which stages are automated, where humans still gate the work, what it changed, and a GitHub query to check the claims yourself.
 
-13 projects · 11 building blocks · live GitHub stats refreshed 2026-12-07
+14 projects · 11 building blocks · live GitHub stats refreshed 2026-12-07
 
 - [Factory levels](#factory-levels)
 - [Projects](#projects)
@@ -23,7 +23,7 @@ Every project is graded on what its agents are actually allowed to do, not on wh
 |---|---|---|---|
 | **L1** | Triage | Agents classify, reproduce and diagnose. They do not push code to the project. | 2 |
 | **L2** | On-demand | A human assigns work; agents open PRs; a human merges. | 3 |
-| **L3** | Pipeline | Work flows from intake to PR without a human trigger; a human gates the merge. | 8 |
+| **L3** | Pipeline | Work flows from intake to PR without a human trigger; a human gates the merge. | 9 |
 | **L4** | Lights-out | Agents merge without human review. | 0 |
 
 ## Projects
@@ -38,6 +38,7 @@ Every project is graded on what its agents are actually allowed to do, not on wh
 | [Strands Factory](#strands-agentsharness-sdk) | L3 · Pipeline | intake, triage, reproduce, implement, test, review, release, monitor | merge | open | – | 9.4k |
 | [Vercel AI SDK](#vercelai) | L3 · Pipeline | intake, triage, reproduce, implement, review, backport, docs | merge | partial | **25–35%**<br><sub>Share of weekly merged PRs authored by the factory (2026-08)</sub> | 28.4k |
 | [Warp](#warpdotdevwarp) | L3 · Pipeline | intake, triage, plan, implement, review, community | spec, merge | closed | – | 66.2k |
+| [Machinist](#owainlewismachinist) 🧪 | L3 · Pipeline | intake, implement, review | decision, merge | open | – | – |
 | [.NET runtime](#dotnetruntime) | L2 · On-demand | implement, review, test | trigger, merge | closed | **878 opened, 535 merged (67.9% success)**<br><sub>CCA PRs over ten months (2026-03)</sub> | 18.5k |
 | [career-ops](#career-ops-hqcareer-ops) | L2 · On-demand | triage, review, test, release, community, docs | decision, merge, release, public-comms | closed | **16 PRs merged, ~25 issues triaged, 1 release**<br><sub>In one documented day (2026-07-02)</sub> | 87.0k |
 | [EmDash](#emdash-cmsemdash) 🧪 | L2 · On-demand | reproduce, diagnose, implement | trigger, merge | open | – | 14.8k |
@@ -146,6 +147,17 @@ Open-sourced in April 2026 with an agent-first contribution model: Oz cloud agen
 - **Stack:** orchestration: Oz (proprietary); models: GPT models (OpenAI is founding sponsor of the repo)
 - _Note:_ Client is open source; server, Warp Drive backend and Oz are proprietary. Some crates are MIT-licensed; the rest is AGPL-3.0.
 - **Sources:** [Warp is now open-source (Zach Lloyd)](https://warp.dev/blog/warp-is-now-open-source), [Warp open-sources its agentic development environment (press release)](https://www.warp.dev/newsroom/2026/4/28/warp-open-sources-its-agentic-development-environment), [Live agent dashboard](https://build.warp.dev)
+
+### owainlewis/machinist
+
+**Machinist** · L3 · Pipeline · license `MIT` · 🧪 experimental
+
+Self-hosted job runner for coding agents: a Go control plane and runners dogfood the project itself, with a machinist bot account opening and merging the repo's own pull requests.
+
+- **Factory:** Machinist (self-hosted) — code open ([owainlewis/machinist](https://github.com/owainlewis/machinist)), since 2026-08
+- **Stack:** orchestration: Machinist control plane (Go) + runner daemons; agents: Claude Code, Codex, Antigravity, Pi (configurable per pipeline step); sandbox: self-hosted runner (laptop, VM, Docker with optional gVisor, or Kubernetes)
+- _Note:_ Repo history shows machinistagent[bot] opening and merging the project's own pull requests (e.g. #881, merged 2026-12-14), and v0.6.0 (2026-12-05) shipped an "LLM merge gate" for risk-based auto-merge plus a PR Steward that auto-retries CI failures. The project's own AGENTS.md grants the agent "standing authorization to squash-merge your own ready PRs once required CI and reviews pass," which leaves unclear whether those "reviews" are human or automated for routine work; graded conservatively as L3 (human still gates most merges) pending a clearer maintainer write-up on how much of this is unattended. 641 stars, early-access.
+- **Sources:** [owainlewis/machinist (GitHub repository, README/CHANGELOG/AGENTS.md)](https://github.com/owainlewis/machinist), [Machinist — A self-hosted software factory](https://machinist.sh/)
 
 ### dotnet/runtime
 
