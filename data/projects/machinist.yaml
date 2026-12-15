@@ -1,0 +1,37 @@
+name: Machinist
+repo: owainlewis/machinist
+license: MIT
+status: experimental
+summary: >-
+  Self-hosted job runner for coding agents: a Go control plane and runners
+  dogfood the project itself, with a machinist bot account opening and
+  merging the repo's own pull requests.
+factory:
+  name: Machinist (self-hosted)
+  since: "2026-08"
+  level: 3
+  stages: [intake, implement, review]
+  human_gates: [decision, merge]
+  factory_code: open
+  factory_repo: owainlewis/machinist
+  stack:
+    orchestration: Machinist control plane (Go) + runner daemons
+    agents: Claude Code, Codex, Antigravity, Pi (configurable per pipeline step)
+    sandbox: self-hosted runner (laptop, VM, Docker with optional gVisor, or Kubernetes)
+  bots: ["machinistagent[bot]"]
+sources:
+  - title: owainlewis/machinist (GitHub repository, README/CHANGELOG/AGENTS.md)
+    url: https://github.com/owainlewis/machinist
+    date: "2026-12-05"
+  - title: Machinist — A self-hosted software factory
+    url: https://machinist.sh/
+notes: >-
+  Repo history shows machinistagent[bot] opening and merging the project's
+  own pull requests (e.g. #881, merged 2026-12-14), and v0.6.0 (2026-12-05)
+  shipped an "LLM merge gate" for risk-based auto-merge plus a PR Steward
+  that auto-retries CI failures. The project's own AGENTS.md grants the
+  agent "standing authorization to squash-merge your own ready PRs once
+  required CI and reviews pass," which leaves unclear whether those
+  "reviews" are human or automated for routine work; graded conservatively
+  as L3 (human still gates most merges) pending a clearer maintainer
+  write-up on how much of this is unattended. 641 stars, early-access.
