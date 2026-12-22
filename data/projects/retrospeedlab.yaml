@@ -1,0 +1,34 @@
+name: RetroSpeedLab
+repo: datenwissenschaften/retro-speedlab-suite
+license: MIT
+status: production
+summary: >-
+  A solo game studio: Claude Code builds each change as a separate agent user,
+  the steward reruns the checks, then squash-merges any green PR outside
+  owner paths every 2 minutes, no human review. Owner-path merges, destructive
+  ops and product decisions still go to the owner.
+factory:
+  name: repo-steward
+  since: 2026-12
+  level: 3
+  stages: [intake, implement, test, review, release, monitor]
+  human_gates: [merge, decision]
+  factory_code: open
+  factory_repo: datenwissenschaften/repo-steward
+  stack:
+    agents: Claude Code (build), repo-steward (orchestrator, re-runs checks, merges)
+    sandbox: separate agent OS user, no access to the steward's own tokens
+sources:
+  - title: "repo-steward: an AI maintainer that opens pull requests and lets CI decide the merge"
+    url: https://www.datenwissenschaften.com/blog/repo-steward-an-ai-maintainer-that-opens-pull-requests-and-lets
+    date: 2026-12-17
+  - title: "repo-steward (PyPI package page)"
+    url: https://pypi.org/project/repo-steward/
+    date: 2026-12-05
+notes: >-
+  Work reaches the agent from three queues without a human trigger: console
+  requests, Bugsink alerts, and open steps of Kanso plans. Merging is gated
+  only on green CI, not on a quiet window or an owner path; those two cases
+  (plus destructive ops and product decisions) are the only places the owner
+  acts. 169 of the repo's 175 pull requests are merged as of 2026-12-22
+  (GitHub search, not a maintainer-published figure).
