@@ -6,7 +6,7 @@
 
 This project tracks **real, public open source repositories** where you can see the factory working: which stages are automated, where humans still gate the work, what it changed, and a GitHub query to check the claims yourself.
 
-13 projects · 11 building blocks · live GitHub stats refreshed 2026-12-21
+14 projects · 11 building blocks · live GitHub stats refreshed 2026-12-21
 
 - [Factory levels](#factory-levels)
 - [Projects](#projects)
@@ -23,7 +23,7 @@ Every project is graded on what its agents are actually allowed to do, not on wh
 |---|---|---|---|
 | **L1** | Triage | Agents classify, reproduce and diagnose. They do not push code to the project. | 2 |
 | **L2** | On-demand | A human assigns work; agents open PRs; a human merges. | 3 |
-| **L3** | Pipeline | Work flows from intake to PR without a human trigger; a human gates the merge. | 8 |
+| **L3** | Pipeline | Work flows from intake to PR without a human trigger; a human gates the merge. | 9 |
 | **L4** | Lights-out | Agents merge without human review. | 0 |
 
 ## Projects
@@ -35,6 +35,7 @@ Every project is graded on what its agents are actually allowed to do, not on wh
 | [Flue](#withastroflue) | L3 · Pipeline | intake, plan, implement, review | decision, merge | open | – | 8.7k |
 | [GitHub Agentic Workflows (gh-aw)](#githubgh-aw) | L3 · Pipeline | intake, triage, implement, review, release, monitor | merge | open | **72 opened, 48 merged (72.7%)**<br><sub>Copilot agent PRs in 24h (daily report) (2026-08-05)</sub> | 5.9k |
 | [Mastra](#mastra-aimastra) | L3 · Pipeline | intake, triage, reproduce, plan, implement, review, docs | decision, merge | open | **25–35%**<br><sub>Share of PRs automated by Factory (since July alpha) (2026-09)</sub> | 30.3k |
+| [RetroSpeedLab](#datenwissenschaftenretro-speedlab-suite) | L3 · Pipeline | intake, implement, test, review, release, monitor | merge, decision | open | – | – |
 | [Strands Factory](#strands-agentsharness-sdk) | L3 · Pipeline | intake, triage, reproduce, implement, test, review, release, monitor | merge | open | – | 9.5k |
 | [Vercel AI SDK](#vercelai) | L3 · Pipeline | intake, triage, reproduce, implement, review, backport, docs | merge | partial | **25–35%**<br><sub>Share of weekly merged PRs authored by the factory (2026-08)</sub> | 28.7k |
 | [Warp](#warpdotdevwarp) | L3 · Pipeline | intake, triage, plan, implement, review, community | spec, merge | closed | – | 66.4k |
@@ -108,6 +109,17 @@ Mastra dogfoods its own open source Factory: GitHub, Linear and Slack feed a boa
 - Factory PRs vs. human PRs (one-week snapshot): **238 opened/merged by Factory vs. 630 merged by humans** (2026-11-18, [source](https://news.ycombinator.com/item?id=50548660))
 - _Note:_ Full auto mode was dropped after bursty backlog imports produced hard-to-review work; stages are now configurable. Code under ee/ directories is source-available, the rest is Apache-2.0. As of 2026-11-18 the team closed mastra-ai/mastra to outside pull requests, asking contributors for detailed issue reproductions instead, citing a surge of low-value AI-generated PRs; Factory itself shipped as an installable open source template (mastra-ai/template-factory, `npm create factory`) the same day. GitHub's public search could not reconcile the team's 868-PR total for that week against visible public-repo activity (536 merged), so the figure may include private repos or a different week.
 - **Sources:** [Announcing Mastra Factory Beta](https://mastra.ai/blog/announcing-mastra-factory-beta), [Show HN: Mastra Factory, the open-source software factory we use to build Mastra](https://news.ycombinator.com/item?id=50548660), [mastra-ai/template-factory (GitHub)](https://github.com/mastra-ai/template-factory)
+
+### datenwissenschaften/retro-speedlab-suite
+
+**RetroSpeedLab** · L3 · Pipeline · license `MIT`
+
+A solo game studio: Claude Code builds each change as a separate agent user, the steward reruns the checks, then squash-merges any green PR outside owner paths every 2 minutes, no human review. Owner-path merges, destructive ops and product decisions still go to the owner.
+
+- **Factory:** repo-steward — code open ([datenwissenschaften/repo-steward](https://github.com/datenwissenschaften/repo-steward)), since 2026-12
+- **Stack:** agents: Claude Code (build), repo-steward (orchestrator, re-runs checks, merges); sandbox: separate agent OS user, no access to the steward's own tokens
+- _Note:_ Work reaches the agent from three queues without a human trigger: console requests, Bugsink alerts, and open steps of Kanso plans. Merging is gated only on green CI, not on a quiet window or an owner path; those two cases (plus destructive ops and product decisions) are the only places the owner acts. 169 of the repo's 175 pull requests are merged as of 2026-12-22 (GitHub search, not a maintainer-published figure).
+- **Sources:** [repo-steward: an AI maintainer that opens pull requests and lets CI decide the merge](https://www.datenwissenschaften.com/blog/repo-steward-an-ai-maintainer-that-opens-pull-requests-and-lets), [repo-steward (PyPI package page)](https://pypi.org/project/repo-steward/)
 
 ### strands-agents/harness-sdk
 
