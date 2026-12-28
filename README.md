@@ -6,7 +6,7 @@
 
 This project tracks **real, public open source repositories** where you can see the factory working: which stages are automated, where humans still gate the work, what it changed, and a GitHub query to check the claims yourself.
 
-15 projects · 11 building blocks · live GitHub stats refreshed 2026-12-21
+15 projects · 11 building blocks · live GitHub stats refreshed 2026-12-28
 
 - [Factory levels](#factory-levels)
 - [Projects](#projects)
@@ -30,21 +30,21 @@ Every project is graded on what its agents are actually allowed to do, not on wh
 
 | Project | Level | Automated stages | Human gates | Factory code | Headline metric | ⭐ |
 |---|---|---|---|---|---|---|
-| [Astro](#withastroastro) | L3 · Pipeline | intake, triage, reproduce, diagnose, implement | merge | open | **200+ → ~30 (−85%)**<br><sub>Open issues (2026-08)</sub> | 64.8k |
+| [Astro](#withastroastro) | L3 · Pipeline | intake, triage, reproduce, diagnose, implement | merge | open | **200+ → ~30 (−85%)**<br><sub>Open issues (2026-08)</sub> | 65.0k |
 | [DocsGPT](#arc53docsgpt) | L3 · Pipeline | intake, triage, review | decision, merge | open | **17 hours -> 6 minutes**<br><sub>Median first response on contributor PRs (Oct 2025 vs Oct 2026) (2026-10)</sub> | 18.4k |
-| [Flue](#withastroflue) | L3 · Pipeline | intake, plan, implement, review | decision, merge | open | – | 8.7k |
+| [Flue](#withastroflue) | L3 · Pipeline | intake, plan, implement, review | decision, merge | open | – | 8.8k |
 | [GitHub Agentic Workflows (gh-aw)](#githubgh-aw) | L3 · Pipeline | intake, triage, implement, review, release, monitor | merge | open | **72 opened, 48 merged (72.7%)**<br><sub>Copilot agent PRs in 24h (daily report) (2026-08-05)</sub> | 5.9k |
-| [Mastra](#mastra-aimastra) | L3 · Pipeline | intake, triage, reproduce, plan, implement, review, docs | decision, merge | open | **25–35%**<br><sub>Share of PRs automated by Factory (since July alpha) (2026-09)</sub> | 30.3k |
-| [RetroSpeedLab](#datenwissenschaftenretro-speedlab-suite) | L3 · Pipeline | intake, implement, test, review, release, monitor | merge, decision | open | – | – |
-| [Strands Factory](#strands-agentsharness-sdk) | L3 · Pipeline | intake, triage, reproduce, implement, test, review, release, monitor | merge | open | – | 9.5k |
-| [Vercel AI SDK](#vercelai) | L3 · Pipeline | intake, triage, reproduce, implement, review, backport, docs | merge | partial | **25–35%**<br><sub>Share of weekly merged PRs authored by the factory (2026-08)</sub> | 28.7k |
-| [Warp](#warpdotdevwarp) | L3 · Pipeline | intake, triage, plan, implement, review, community | spec, merge | closed | – | 66.4k |
-| [Machinist](#owainlewismachinist) 🧪 | L3 · Pipeline | intake, implement, review | decision, merge | open | – | – |
-| [.NET runtime](#dotnetruntime) | L2 · On-demand | implement, review, test | trigger, merge | closed | **878 opened, 535 merged (67.9% success)**<br><sub>CCA PRs over ten months (2026-03)</sub> | 18.5k |
-| [career-ops](#career-ops-hqcareer-ops) | L2 · On-demand | triage, review, test, release, community, docs | decision, merge, release, public-comms | closed | **16 PRs merged, ~25 issues triaged, 1 release**<br><sub>In one documented day (2026-07-02)</sub> | 89.7k |
-| [EmDash](#emdash-cmsemdash) 🧪 | L2 · On-demand | reproduce, diagnose, implement | trigger, merge | open | – | 14.9k |
-| [Bootstrap](#twbsbootstrap) | L1 · Triage | triage, reproduce, diagnose, implement | decision, merge, public-comms | unknown | **500+ → 230**<br><sub>Open issues + PRs (2026-10)</sub> | 175.2k |
-| [Metabase](#metabasemetabase) | L1 · Triage | triage, reproduce | trigger, decision | closed | – | 51.0k |
+| [Mastra](#mastra-aimastra) | L3 · Pipeline | intake, triage, reproduce, plan, implement, review, docs | decision, merge | open | **25–35%**<br><sub>Share of PRs automated by Factory (since July alpha) (2026-09)</sub> | 30.4k |
+| [RetroSpeedLab](#datenwissenschaftenretro-speedlab-suite) | L3 · Pipeline | intake, implement, test, review, release, monitor | merge, decision | open | – | 1 |
+| [Strands Factory](#strands-agentsharness-sdk) | L3 · Pipeline | intake, triage, reproduce, implement, test, review, release, monitor | merge | open | – | 9.6k |
+| [Vercel AI SDK](#vercelai) | L3 · Pipeline | intake, triage, reproduce, implement, review, backport, docs | merge | partial | **25–35%**<br><sub>Share of weekly merged PRs authored by the factory (2026-08)</sub> | 28.8k |
+| [Warp](#warpdotdevwarp) | L3 · Pipeline | intake, triage, plan, implement, review, community | spec, merge | closed | – | 66.5k |
+| [Machinist](#owainlewismachinist) 🧪 | L3 · Pipeline | intake, implement, review | decision, merge | open | – | 670 |
+| [.NET runtime](#dotnetruntime) | L2 · On-demand | implement, review, test | trigger, merge | closed | **878 opened, 535 merged (67.9% success)**<br><sub>CCA PRs over ten months (2026-03)</sub> | 18.6k |
+| [career-ops](#career-ops-hqcareer-ops) | L2 · On-demand | triage, review, test, release, community, docs | decision, merge, release, public-comms | closed | **16 PRs merged, ~25 issues triaged, 1 release**<br><sub>In one documented day (2026-07-02)</sub> | 91.2k |
+| [EmDash](#emdash-cmsemdash) 🧪 | L2 · On-demand | reproduce, diagnose, implement | trigger, merge | open | – | 15.0k |
+| [Bootstrap](#twbsbootstrap) | L1 · Triage | triage, reproduce, diagnose, implement | decision, merge, public-comms | unknown | **500+ → 230**<br><sub>Open issues + PRs (2026-10)</sub> | 175.7k |
+| [Metabase](#metabasemetabase) | L1 · Triage | triage, reproduce | trigger, decision | closed | – | 51.2k |
 
 🧪 = experimental. "Factory code" says whether the factory itself is published (open), partly published (partial) or internal (closed).
 
@@ -130,7 +130,7 @@ Strandly, AWS's deployment of the open source Strands Factory, triages issues, r
 
 - **Factory:** Strands Factory (Strandly) — code open ([strands-agents/devtools](https://github.com/strands-agents/devtools)), since 2026-11
 - **Stack:** orchestration: Strands Harness + Harness SDK on Amazon Bedrock AgentCore Runtime; agents: Strandly (reference deployment of Strands Factory); sandbox: Amazon Bedrock AgentCore Runtime instance, separate from the agent's credentials/state runtime
-- **Check it yourself:** [`is:pr author:strandly-the-agent`](https://github.com/strands-agents/harness-sdk/issues?q=is%3Apr+author%3Astrandly-the-agent) — **403** found
+- **Check it yourself:** [`is:pr author:strandly-the-agent`](https://github.com/strands-agents/harness-sdk/issues?q=is%3Apr+author%3Astrandly-the-agent) — **409** found
 - _Note:_ Strandly's GitHub account has triage-level access on strands-agents/harness-sdk only (no org membership, no push/merge permission); it pushes to its own fork and opens PRs like an outside contributor. 270 PRs by strandly-the-agent found via the evidence query at check time (2026-12-01). Factory source lives under strands-agents/devtools/tree/main/strands-factory.
 - **Sources:** [Strands Factory: how we build software with autonomous agents](https://strandsagents.com/blog/introducing-strands-factory/)
 
@@ -179,7 +179,7 @@ Team members assign scoped issues to GitHub Copilot Coding Agent, which opens PR
 
 - **Factory:** Copilot Coding Agent (CCA) — code closed, since 2025-05
 - **Stack:** agents: GitHub Copilot Coding Agent
-- **Check it yourself:** [`is:pr head:copilot/`](https://github.com/dotnet/runtime/issues?q=is%3Apr+head%3Acopilot%2F) — **1880** found
+- **Check it yourself:** [`is:pr head:copilot/`](https://github.com/dotnet/runtime/issues?q=is%3Apr+head%3Acopilot%2F) — **1885** found
 - CCA PRs over ten months: **878 opened, 535 merged (67.9% success)** (2026-03, [source](https://devblogs.microsoft.com/dotnet/ten-months-with-cca-in-dotnet-runtime/))
 - Revert rate of merged CCA PRs: **0.6%** (2026-03, [source](https://startdebugging.net/2026/03/copilot-coding-agent-dotnet-runtime-ten-months-data/))
 - **Sources:** [Ten Months with Copilot Coding Agent in dotnet/runtime (Stephen Toub)](https://devblogs.microsoft.com/dotnet/ten-months-with-cca-in-dotnet-runtime/)
@@ -205,7 +205,7 @@ Flue-powered investigation bot started by a maintainer label (bot:repro): it rep
 
 - **Factory:** Investigate bot — code open
 - **Stack:** orchestration: Flue in GitHub Actions
-- **Check it yourself:** [`is:issue label:triage/verified`](https://github.com/emdash-cms/emdash/issues?q=is%3Aissue+label%3Atriage%2Fverified) — **93** found
+- **Check it yourself:** [`is:issue label:triage/verified`](https://github.com/emdash-cms/emdash/issues?q=is%3Aissue+label%3Atriage%2Fverified) — **96** found
 - **Sources:** [.flue/README.md](https://github.com/emdash-cms/emdash/blob/969c6cb3a50f0d5a951ea98730e2f8133446f44e/.flue/README.md), [Design rationale (PR](https://github.com/emdash-cms/emdash/pull/1090)
 
 ### twbs/bootstrap
@@ -239,15 +239,15 @@ Open source pieces you can use to build your own factory. Listed only if they co
 |---|---|---|---|---|---|
 | [CXDB](https://github.com/strongdm/cxdb) | context-store | `Apache-2.0` | Self-hosted context store for agents from StrongDM's factory: turn DAG, blob deduplication, dynamic types and visual debugging. | – | 537 |
 | [AgentFactory](https://github.com/supaku/agentfactory) | factory-platform | `MIT` | TypeScript orchestrator for fleets of coding agents (Claude and others) driven from Linear: multi-agent fleet management for a software factory. | – | 67 |
-| [Mastra Factory](https://factory.mastra.ai/) | factory-platform | `unknown` | Open source, configurable factory: connect GitHub, Linear and Slack, define how work moves through stages, run each stage in manual or auto mode. Scaffold with `npm create factory@latest`. | mastra-ai/mastra | 94 |
+| [Mastra Factory](https://factory.mastra.ai/) | factory-platform | `unknown` | Open source, configurable factory: connect GitHub, Linear and Slack, define how work moves through stages, run each stage in manual or auto mode. Scaffold with `npm create factory@latest`. | mastra-ai/mastra | 99 |
 | [Attractor](https://github.com/strongdm/attractor) | spec | `Apache-2.0` | StrongDM's non-interactive coding agent published as natural-language specs (NLSpecs) that your own agent implements. Reference design behind the "lights-out" software factory; several community implementations exist. | – | 1.4k |
 | [eve software factory template (Vercel)](https://vercel.fyi/eve-software-factory) | template | `unknown` | One-click deployable open source factory with four agents (Classifier, Analyzer, Implementer, Reviewer), derived from the AI SDK team's setup. | – | – |
 | [software-factory (Jim Bennett / Arize)](https://github.com/jimbobbennett/software-factory) | template | `MIT` | Small reference factory (spec, build, review, release agents with CI and a merge gate) that also evaluates its own prompts; builds the ship-it-card demo app. | – | 5 |
-| [triagebot-action](https://github.com/withastro/triagebot-action) | triage | `unknown` | GitHub Action extracted from Astro's factory: agents reproduce, diagnose and verify issues before a human sees them, driven by a project-specific triage skill in .agents/skills/triage. | withastro/astro | 239 |
+| [triagebot-action](https://github.com/withastro/triagebot-action) | triage | `unknown` | GitHub Action extracted from Astro's factory: agents reproduce, diagnose and verify issues before a human sees them, driven by a project-specific triage skill in .agents/skills/triage. | withastro/astro | 240 |
 | [Fabro](https://github.com/fabro-sh/fabro) | workflow-engine | `MIT` | Rust implementation of the Attractor ideas: processes as Graphviz DOT graphs with branching, loops and human approval gates, model routing via stylesheets, cloud sandboxes. | – | 2.0k |
-| [Flue](https://github.com/withastro/flue) | workflow-engine | `Apache-2.0` | Framework for durable agent workflows that grew out of Astro's auto-triage; connects agents to GitHub, Slack and more. | withastro/astro, withastro/flue, emdash-cms/emdash | 8.7k |
+| [Flue](https://github.com/withastro/flue) | workflow-engine | `Apache-2.0` | Framework for durable agent workflows that grew out of Astro's auto-triage; connects agents to GitHub, Slack and more. | withastro/astro, withastro/flue, emdash-cms/emdash | 8.8k |
 | [GitHub Agentic Workflows](https://github.com/github/gh-aw) | workflow-engine | `MIT` | Agentic workflows written in Markdown and run on GitHub Actions; the githubnext/agentics repo ships ready-made workflows (Issue Arborist, Sub Issue Closer, ...). | github/gh-aw | 5.9k |
-| [Takt](https://takt.now/) | workflow-engine | `AGPL-3.0-only` | Go coordinator and worker fleet that schedules the sandboxed processes coding agents start (test suites, builds), across multiple machines, so the agent's own container stays small while the actual workload runs where resources exist. | crmne/takt | 147 |
+| [Takt](https://takt.now/) | workflow-engine | `AGPL-3.0-only` | Go coordinator and worker fleet that schedules the sandboxed processes coding agents start (test suites, builds), across multiple machines, so the agent's own container stays small while the actual workload runs where resources exist. | crmne/takt | 161 |
 
 ## Inclusion criteria
 
